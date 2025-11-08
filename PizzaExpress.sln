@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaExpress.Api", "PizzaExpress.Api\PizzaExpress.Api.csproj", "{E7012017-2AE5-4E7C-ABA2-4DD6F972C413}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaExpress.Core", "PizzaExpress.Core\PizzaExpress.Core.csproj", "{54415AA4-AC86-41D4-8A9A-71A794EBC5BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaExpress.Infrastructure", "PizzaExpress.Infrastructure\PizzaExpress.Infrastructure.csproj", "{DBBB3A6B-605C-4BEE-84D3-C2E900196B39}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PizzaExpress.Tests", "PizzaExpress.Tests\PizzaExpress.Tests.csproj", "{A7565EE1-3CE7-48E7-8065-D49F02EEF89F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7012017-2AE5-4E7C-ABA2-4DD6F972C413}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7012017-2AE5-4E7C-ABA2-4DD6F972C413}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7012017-2AE5-4E7C-ABA2-4DD6F972C413}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7012017-2AE5-4E7C-ABA2-4DD6F972C413}.Release|Any CPU.Build.0 = Release|Any CPU
+		{54415AA4-AC86-41D4-8A9A-71A794EBC5BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{54415AA4-AC86-41D4-8A9A-71A794EBC5BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{54415AA4-AC86-41D4-8A9A-71A794EBC5BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{54415AA4-AC86-41D4-8A9A-71A794EBC5BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBBB3A6B-605C-4BEE-84D3-C2E900196B39}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBBB3A6B-605C-4BEE-84D3-C2E900196B39}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBBB3A6B-605C-4BEE-84D3-C2E900196B39}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBBB3A6B-605C-4BEE-84D3-C2E900196B39}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A7565EE1-3CE7-48E7-8065-D49F02EEF89F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A7565EE1-3CE7-48E7-8065-D49F02EEF89F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A7565EE1-3CE7-48E7-8065-D49F02EEF89F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A7565EE1-3CE7-48E7-8065-D49F02EEF89F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B8A93453-6606-4BC2-8E6F-C35567E434B7}
+	EndGlobalSection
+EndGlobal
